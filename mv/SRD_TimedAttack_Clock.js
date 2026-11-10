@@ -128,7 +128,7 @@
  *
  *
  * This Plugin requires the Timed Attack Core Plugin (SRD_TimedAttackCore)
- * http://sumrndm.site/timed-attack-core
+ * https://someran.dev/rpgmaker/plugins/mv/SRD_TimedAttackCore.js
  *
  * This is a Timed Attack that is based off of the movement of a hand of a
  * clock that revolves around the face of the clock.

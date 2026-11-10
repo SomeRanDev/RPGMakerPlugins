@@ -2114,7 +2114,7 @@
  *
  *
  * This plugin requires the Camera Core plugin:
- * http://sumrndm.site/camera-core/
+ * https://someran.dev/rpgmaker/plugins/mv/SRD_CameraCore.js/
  *
  * This plugin allows developers to set the camera to move based on what regions 
  * the player moves onto.
@@ -2224,7 +2224,7 @@ for(let i = 1; i <= 100; i++) {
 _.alertNeedCameraCore = function() {
 	alert("The 'SRD_CameraCore' plugin is required for using the 'SRD_AutoCamera' plugin.");
 	if(confirm("Do you want to open the download page to 'SRD_CameraCore'?")) {
-		window.open('http://sumrndm.site/camera-core/');
+		window.open('https://someran.dev/rpgmaker/plugins/mv/SRD_CameraCore.js/');
 	}
 };
 

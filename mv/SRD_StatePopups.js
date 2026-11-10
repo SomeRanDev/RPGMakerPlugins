@@ -433,7 +433,7 @@
  *
  *
  * This plugin requires the Battle Popup Customizer plugin:
- * http://sumrndm.site/battle-popup-customizer/
+ * https://someran.dev/battle-popup-customizer/
  *
  * This is an extension to the Battle Popup Customizer that adds popups that 
  * display the addition or removal of States and Buffs during battles.

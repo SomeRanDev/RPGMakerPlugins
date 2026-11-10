@@ -560,7 +560,7 @@
  *
  *
  * This plugin requires the Character Creator plugin:
- * http://sumrndm.site/character-creator/
+ * https://someran.dev/rpgmaker/plugins/mv/SRD_CharacterCreator.js/
  *
  *
  * This plugin allows developers to give custom characters multiple expressions

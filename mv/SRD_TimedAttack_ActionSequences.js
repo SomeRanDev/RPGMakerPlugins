@@ -12,7 +12,7 @@
  * This Plugin requires two Plugins:
  *
  * Timed Attack Core
- *    (http://sumrndm.site/timed-attack-core)
+ *    (https://someran.dev/rpgmaker/plugins/mv/SRD_TimedAttackCore.js)
  *
  * Yanfly's Battle Engine Core
  *    (http://yanfly.moe/2015/10/10/yep-3-battle-engine-core/)

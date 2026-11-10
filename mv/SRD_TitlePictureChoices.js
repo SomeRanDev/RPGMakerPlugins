@@ -76,10 +76,10 @@
  *
  *
  * This plugin requires the Game Upgrade plugin:
- * http://sumrndm.site/game-upgrade/
+ * https://someran.dev/rpgmaker/plugins/mv/SRD_GameUpgrade.js/
  *
  * This Plugin also requires the Title Command Customizer:
- * http://sumrndm.site/title-command-customizer/
+ * https://someran.dev/rpgmaker/plugins/mv/SRD_TitleCommandCustomizer.js/
  *
  *
  * This plugin gives developers the capability to add animated pictures as 
@@ -165,7 +165,7 @@ function Sprite_TitlePictureChoice() {
 _.alertNeedGameUpgrade = function() {
 	alert("The 'SRD_GameUpgrade' plugin is required for using the 'SRD_TitlePictureChoices' plugin.");
 	if(confirm("Do you want to open the download page to 'SRD_GameUpgrade'?")) {
-		window.open('http://sumrndm.site/game-upgrade/');
+		window.open('https://someran.dev/rpgmaker/plugins/mv/SRD_GameUpgrade.js/');
 	}
 };
 
@@ -178,7 +178,7 @@ if(SRD.requirePlugin(
 	'SumRndmDde Title Command Customizer', 
 	'SRD_TitlePictureChoices', 
 	'SRD_TitleCommandCustomizer', 
-	'http://sumrndm.site/title-command-customizer/')) return;
+	'https://someran.dev/rpgmaker/plugins/mv/SRD_TitleCommandCustomizer.js/')) return;
 
 //-----------------------------------------------------------------------------
 // SRD.TitlePictureChoices

@@ -14,7 +14,7 @@
  *
  *
  * This plugin requires the Summon Core plugin:
- * http://sumrndm.site/summon-core/
+ * https://someran.dev/rpgmaker/plugins/mv/SRD_SummonCore.js/
  *
  * This plugin allows developers to create summons that replace the user or 
  * party while active.
@@ -99,7 +99,7 @@ SRD.NotetagGetters.push(_.loadNotetags);
 _.alertNeedSummonCore = function() {
 	alert("The 'SRD_SummonCore' plugin is required for using the 'SRD_ReplaceSummons' plugin.");
 	if(confirm("Do you want to open the download page to 'SRD_SummonCore'?")) {
-		window.open('http://sumrndm.site/summon-core/');
+		window.open('https://someran.dev/rpgmaker/plugins/mv/SRD_SummonCore.js/');
 	}
 };
 

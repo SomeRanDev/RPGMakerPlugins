@@ -48,7 +48,7 @@
  *
  *
  * This plugin requires the Window Upgrade plugin:
- * http://sumrndm.site/window-upgrade/
+ * https://someran.dev/rpgmaker/plugins/mv/SRD_WindowUpgrade.js/
  *
  *
  * This plugin provides a confirmation popup prior to the player leaving the 
@@ -125,7 +125,7 @@ Imported["SumRndmDde Quit Confirmation"] = 1.00;
 _.alertNeedGameUpgrade = function() {
 	alert("The 'SRD_GameUpgrade' plugin is required for using the 'SRD_QuitConfirmation' plugin.");
 	if(confirm("Do you want to open the download page to 'SRD_GameUpgrade'?")) {
-		window.open('http://sumrndm.site/game-upgrade/');
+		window.open('https://someran.dev/rpgmaker/plugins/mv/SRD_GameUpgrade.js/');
 	}
 };
 
@@ -138,7 +138,7 @@ if(SRD.requirePlugin(
 	'SumRndmDde Window Upgrade', 
 	'SRD_QuitConfirmation', 
 	'SRD_WindowUpgrade', 
-	'http://sumrndm.site/window-upgrade/')) return;
+	'https://someran.dev/rpgmaker/plugins/mv/SRD_WindowUpgrade.js/')) return;
 
 //-----------------------------------------------------------------------------
 // SRD.QuitConfirmation

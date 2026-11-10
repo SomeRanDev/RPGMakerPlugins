@@ -15,7 +15,7 @@
  *
  *
  * This plugin requires the Character Creator EX plugin:
- * http://sumrndm.site/character-creator-ex/
+ * https://someran.dev/rpgmaker/plugins/mv/SRD_CharacterCreatorEX.js/
  *
  *
  * This plugin allows developers to give custom characters multiple expressions
@@ -127,7 +127,7 @@ Imported["SumRndmDde CCEX Message Faces"] = 1.01;
 _.alertNeedGameUpgrade = function() {
 	alert("The 'SRD_GameUpgrade' plugin is required for using the 'SRD_CCEX_MessageFaces' plugin.");
 	if(confirm("Do you want to open the download page to 'SRD_GameUpgrade'?")) {
-		window.open('http://sumrndm.site/game-upgrade/');
+		window.open('https://someran.dev/rpgmaker/plugins/mv/SRD_GameUpgrade.js/');
 	}
 };
 
@@ -140,7 +140,7 @@ if(SRD.requirePlugin(
 	'SumRndmDde Character Creator EX', 
 	'SRD_CCEX_MessageFaces', 
 	'SRD_CharacterCreatorEX', 
-	'http://sumrndm.site/character-creator-ex/')) return;
+	'https://someran.dev/rpgmaker/plugins/mv/SRD_CharacterCreatorEX.js/')) return;
 
 //-----------------------------------------------------------------------------
 // SRD.CustomFaces

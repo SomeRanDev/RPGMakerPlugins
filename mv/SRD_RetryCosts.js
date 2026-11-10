@@ -50,7 +50,7 @@
  *
  *
  * This Plugin requires the Game Over Core (SRD_GameOverCore)
- * http://sumrndm.site/game-over-core/
+ * https://someran.dev/rpgmaker/plugins/mv/SRD_GameOverCore.js/
  *
  * This plugin allows developers to setup specific costs for the Player to 
  * have to pay in order to retry a battle.
@@ -144,7 +144,7 @@ _.goldText = String(params['Gold Text']);
 _.alertNeedGameOverCore = function() {
 	alert("The 'SRD_GameOverCore' plugin is required for using the 'SRD_RetryUpgrade' plugin.");
 	if(confirm("Do you want to open the download page to 'SRD_GameOverCore'?")) {
-		window.open('http://sumrndm.site/game-over-core/');
+		window.open('https://someran.dev/rpgmaker/plugins/mv/SRD_GameOverCore.js/');
 	}
 };
 

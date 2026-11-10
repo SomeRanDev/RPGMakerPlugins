@@ -46,7 +46,7 @@
  * https://someran.dev/youtube (good content)
  * https://twitch.tv/SomeRanDev (livestreams maybe)
  * https://bsky.app/profile/someran.dev (active gamedev posts maybe)
- * http://sumrndm.site
+ * https://someran.dev
  *
  * Until next time,
  *   ~ SomeRanDev

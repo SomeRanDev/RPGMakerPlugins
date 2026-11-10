@@ -9,7 +9,7 @@
  *
  *
  * This plugin requires the Summon Core plugin:
- * http://sumrndm.site/summon-core/
+ * https://someran.dev/rpgmaker/plugins/mv/SRD_SummonCore.js/
  *
  * This plugin allows summoned Actors to use static battler images as opposed 
  * to side-view Actor battler images.
@@ -107,7 +107,7 @@ SRD.NotetagGetters.push(_.loadNotetags);
 _.alertNeedSummonCore = function() {
 	alert("The 'SRD_SummonCore' plugin is required for using the 'SRD_SummonBattlerImages' plugin.");
 	if(confirm("Do you want to open the download page to 'SRD_SummonCore'?")) {
-		window.open('http://sumrndm.site/summon-core/');
+		window.open('https://someran.dev/rpgmaker/plugins/mv/SRD_SummonCore.js/');
 	}
 };
 

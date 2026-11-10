@@ -423,7 +423,7 @@
  *
  *
  * This plugin requires the Game Over Core plugin:
- * http://sumrndm.site/game-over-core/
+ * https://someran.dev/rpgmaker/plugins/mv/SRD_GameOverCore.js/
  *
  * This plugin takes players to a new scene after retrying a battle. 
  * It allows users to manage skills, equips, options, etc.
@@ -565,7 +565,7 @@ _.specialTilingSpriteUpdate = function() {
 _.alertNeedGameOverCore = function() {
 	alert("The 'SRD_GameOverCore' plugin is required for using the 'SRD_RetryUpgrade' plugin.");
 	if(confirm("Do you want to open the download page to 'SRD_GameOverCore'?")) {
-		window.open('http://sumrndm.site/game-over-core/');
+		window.open('https://someran.dev/rpgmaker/plugins/mv/SRD_GameOverCore.js/');
 	}
 };
 

@@ -109,7 +109,7 @@
  *
  *
  * This Plugin requires the Timed Attack Core Plugin (SRD_TimedAttackCore)
- * http://sumrndm.site/timed-attack-core
+ * https://someran.dev/rpgmaker/plugins/mv/SRD_TimedAttackCore.js
  *
  *A Timed Attack that requires the Player to push the arrow keys in the 
  * sequence shown on screen.

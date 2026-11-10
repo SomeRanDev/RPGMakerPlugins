@@ -74,7 +74,7 @@ _.alertNeedSuperToolsEngine = function(update) {
 		alert("The 'SRD_SuperToolsEngine' plugin is required for using the 'SRD_PluginUpdater' plugin.");
 	}
 	if(confirm("Do you want to open the download page to 'SRD_SuperToolsEngine'?")) {
-		window.open('http://sumrndm.site/super-tools-engine/');
+		window.open('https://someran.dev/rpgmaker/plugins/mv/SRD_SuperToolsEngine.js/');
 	}
 };
 

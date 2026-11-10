@@ -15,10 +15,10 @@
  *
  *
  * This plugin requires the Game Upgrade plugin:
- * http://sumrndm.site/game-upgrade/
+ * https://someran.dev/rpgmaker/plugins/mv/SRD_GameUpgrade.js/
  *
  * This plugin requires the Options Upgrade plugin:
- * http://sumrndm.site/options-upgrade/
+ * https://someran.dev/rpgmaker/plugins/mv/SRD_OptionsUpgrade.js/
  *
  *
  * This plugin provides developers with the ability to add "options" to the 
@@ -111,11 +111,11 @@
  *
  *
  * Thank you for reading! Please submit any bugs here:
- * http://sumrndm.site/report-bug/
+ * https://github.com/SomeRanDev/RPGMakerPlugins/issues/new?template=bug.yaml/
  *
  *
  * Check out more of my content in these places:
- * http://sumrndm.site/
+ * https://someran.dev/
  * https://www.youtube.com/SumRndmDde
  *
  *
@@ -192,7 +192,7 @@ Imported["SumRndmDde Options Creator"] = 1.00;
 _.alertNeedGameUpgrade = function() {
 	alert("The 'SRD_GameUpgrade' plugin is required for using the 'SRD_OptionsCreator' plugin.");
 	if(confirm("Do you want to open the download page to 'SRD_GameUpgrade'?")) {
-		window.open('http://sumrndm.site/game-upgrade/');
+		window.open('https://someran.dev/rpgmaker/plugins/mv/SRD_GameUpgrade.js/');
 	}
 };
 
@@ -205,7 +205,7 @@ if(SRD.requirePlugin(
 	'SumRndmDde Options Upgrade', 
 	'SRD_OptionsCreator', 
 	'SRD_OptionsUpgrade', 
-	'http://sumrndm.site/options-upgrade/')) return;
+	'https://someran.dev/rpgmaker/plugins/mv/SRD_OptionsUpgrade.js/')) return;
 
 //-----------------------------------------------------------------------------
 // SRD.OptionsCreator

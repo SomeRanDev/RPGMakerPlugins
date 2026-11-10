@@ -18,7 +18,7 @@
  *
  *
  * This plugin requires the Camera Core plugin:
- * http://sumrndm.site/camera-core/
+ * https://someran.dev/rpgmaker/plugins/mv/SRD_CameraCore.js/
  *
  * This plugin gives the camera of your game smoother motion during gameplay 
  * and specific camera motions.
@@ -80,7 +80,7 @@ _.power = parseFloat(0.01 / parseFloat(params['Delay Power']));
 _.alertNeedCameraCore = function() {
 	alert("The 'SRD_CameraCore' plugin is required for using the 'SRD_SmoothCamera' plugin.");
 	if(confirm("Do you want to open the download page to 'SRD_CameraCore'?")) {
-		window.open('http://sumrndm.site/camera-core/');
+		window.open('https://someran.dev/rpgmaker/plugins/mv/SRD_CameraCore.js/');
 	}
 };
 

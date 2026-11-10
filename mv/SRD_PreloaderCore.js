@@ -258,7 +258,7 @@
  *
  *
  * This plugin requires the Game Upgrade plugin:
- * http://sumrndm.site/game-upgrade/
+ * https://someran.dev/rpgmaker/plugins/mv/SRD_GameUpgrade.js/
  *
  * This plugin allows developers to preload specific audio and images before 
  * running the game through a new pre-title scene.
@@ -379,7 +379,7 @@ function Scene_Preload() {
 _.alertNeedGameUpgrade = function() {
 	alert("The 'SRD_GameUpgrade' plugin is required for using the 'SRD_PreloaderCore' plugin.");
 	if(confirm("Do you want to open the download page to 'SRD_GameUpgrade'?")) {
-		window.open('http://sumrndm.site/game-upgrade/');
+		window.open('https://someran.dev/rpgmaker/plugins/mv/SRD_GameUpgrade.js/');
 	}
 };
 

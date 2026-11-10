@@ -5,7 +5,7 @@
  * @param Credit Data
  * @type struct<Categories>[]
  * @desc The data for the credit information.
- * @default ["{\"Name\":\"Plugins\",\"Credits\":\"[\\\"{\\\\\\\"Name\\\\\\\":\\\\\\\"SumRndmDde\\\\\\\",\\\\\\\"URL\\\\\\\":\\\\\\\"http://sumrndm.site\\\\\\\",\\\\\\\"Description\\\\\\\":\\\\\\\"\\\\\\\\\\\\\\\"SumRndmDde made plugins for this game.\\\\\\\\\\\\\\\"\\\\\\\"}\\\",\\\"{\\\\\\\"Name\\\\\\\":\\\\\\\"Example 1\\\\\\\",\\\\\\\"URL\\\\\\\":\\\\\\\"https://www.google.com\\\\\\\",\\\\\\\"Description\\\\\\\":\\\\\\\"\\\\\\\\\\\\\\\"This is an example.\\\\\\\\\\\\\\\\n\\\\\\\\\\\\\\\\nYou can delete this by changing the \\\\\\\\\\\\\\\\n\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\"Credit Data\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\" parameter.\\\\\\\\\\\\\\\"\\\\\\\"}\\\"]\"}","{\"Name\":\"Art Assets\",\"Credits\":\"[\\\"{\\\\\\\"Name\\\\\\\":\\\\\\\"Kadokawa\\\\\\\",\\\\\\\"URL\\\\\\\":\\\\\\\"http://www.rpgmakerweb.com/company/beta\\\\\\\",\\\\\\\"Description\\\\\\\":\\\\\\\"\\\\\\\\\\\\\\\"This is credit to Kadokawa for RTP assets.\\\\\\\\\\\\\\\"\\\\\\\"}\\\"]\"}","{\"Name\":\"Music\",\"Credits\":\"[]\"}","{\"Name\":\"Other\",\"Credits\":\"[]\"}"]
+ * @default ["{\"Name\":\"Plugins\",\"Credits\":\"[\\\"{\\\\\\\"Name\\\\\\\":\\\\\\\"SumRndmDde\\\\\\\",\\\\\\\"URL\\\\\\\":\\\\\\\"https://someran.dev\\\\\\\",\\\\\\\"Description\\\\\\\":\\\\\\\"\\\\\\\\\\\\\\\"SumRndmDde made plugins for this game.\\\\\\\\\\\\\\\"\\\\\\\"}\\\",\\\"{\\\\\\\"Name\\\\\\\":\\\\\\\"Example 1\\\\\\\",\\\\\\\"URL\\\\\\\":\\\\\\\"https://www.google.com\\\\\\\",\\\\\\\"Description\\\\\\\":\\\\\\\"\\\\\\\\\\\\\\\"This is an example.\\\\\\\\\\\\\\\\n\\\\\\\\\\\\\\\\nYou can delete this by changing the \\\\\\\\\\\\\\\\n\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\"Credit Data\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\" parameter.\\\\\\\\\\\\\\\"\\\\\\\"}\\\"]\"}","{\"Name\":\"Art Assets\",\"Credits\":\"[\\\"{\\\\\\\"Name\\\\\\\":\\\\\\\"Kadokawa\\\\\\\",\\\\\\\"URL\\\\\\\":\\\\\\\"http://www.rpgmakerweb.com/company/beta\\\\\\\",\\\\\\\"Description\\\\\\\":\\\\\\\"\\\\\\\\\\\\\\\"This is credit to Kadokawa for RTP assets.\\\\\\\\\\\\\\\"\\\\\\\"}\\\"]\"}","{\"Name\":\"Music\",\"Credits\":\"[]\"}","{\"Name\":\"Other\",\"Credits\":\"[]\"}"]
  *
  * @param Add to Title?
  * @desc If this is set to 'true', a command will be added to the title screen that will open the credits page.
@@ -73,7 +73,7 @@
  *
  *
  * This plugin requires the Game Upgrade plugin:
- * http://sumrndm.site/game-upgrade/
+ * https://someran.dev/rpgmaker/plugins/mv/SRD_GameUpgrade.js/
  *
  * This is a plugin that adds an entirely new scene to your game for the 
  * purpose of giving credit!
@@ -202,7 +202,7 @@ function Window_CreditsList() {
 _.alertNeedGameUpgrade = function() {
 	alert("The 'SRD_GameUpgrade' plugin is required for using the 'SRD_CreditsPlugin' plugin.");
 	if(confirm("Do you want to open the download page to 'SRD_GameUpgrade'?")) {
-		window.open('http://sumrndm.site/game-upgrade/');
+		window.open('https://someran.dev/rpgmaker/plugins/mv/SRD_GameUpgrade.js/');
 	}
 };
 

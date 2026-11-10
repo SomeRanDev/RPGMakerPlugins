@@ -10,7 +10,7 @@
  *
  *
  * This plugin requires the Character Creator plugin:
- * http://sumrndm.site/character-creator/
+ * https://someran.dev/rpgmaker/plugins/mv/SRD_CharacterCreator.js/
  *
  *
  * This plugin allows Actors to have their sprites and images dynamically 

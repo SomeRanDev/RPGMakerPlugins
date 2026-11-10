@@ -98,7 +98,7 @@
  *
  *
  * This Plugin requires the Timed Attack Core Plugin (SRD_TimedAttackCore)
- * http://sumrndm.site/timed-attack-core
+ * https://someran.dev/rpgmaker/plugins/mv/SRD_TimedAttackCore.js
  *
  * Adds a new Timed Attack system that requires the Player to mash a button 
  * to get a gauge to a certain point.

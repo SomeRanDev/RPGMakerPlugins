@@ -10,7 +10,7 @@
  *
  *
  * This plugin requires the Character Creator plugin:
- * http://sumrndm.site/character-creator-ex/
+ * https://someran.dev/rpgmaker/plugins/mv/SRD_CharacterCreatorEX.js/
  *
  *
  * This plugin allows Actors to have their sprites and images dynamically 
@@ -82,7 +82,7 @@ Imported["SumRndmDde CCEX Dynamic Actors"] = 1.00;
 _.alertNeedGameUpgrade = function() {
 	alert("The 'SRD_GameUpgrade' plugin is required for using the 'SRD_CCEX_DynamicFaces' plugin.");
 	if(confirm("Do you want to open the download page to 'SRD_GameUpgrade'?")) {
-		window.open('http://sumrndm.site/game-upgrade/');
+		window.open('https://someran.dev/rpgmaker/plugins/mv/SRD_GameUpgrade.js/');
 	}
 };
 
@@ -95,7 +95,7 @@ if(SRD.requirePlugin(
 	'SumRndmDde Character Creator EX', 
 	'SRD_CCEX_DynamicActors', 
 	'SRD_CharacterCreatorEX', 
-	'http://sumrndm.site/character-creator-ex/')) return;
+	'https://someran.dev/rpgmaker/plugins/mv/SRD_CharacterCreatorEX.js/')) return;
 
 //-----------------------------------------------------------------------------
 // SRD.DynamicActorsEX

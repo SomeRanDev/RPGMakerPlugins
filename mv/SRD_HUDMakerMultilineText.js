@@ -48,7 +48,7 @@ function Sprite_HUDTextMultiline() {
 if(!Imported["SumRndmDde HUD Maker"]) {
 	alert("The 'SRD_HUDMaker' plugin is required for using the 'SRD_HUDMakerMultilineText' plugin.");
 	if(confirm("Do you want to open the download page to 'SRD_HUDMaker'?")) {
-		window.open('http://sumrndm.site/hud-maker/');
+		window.open('https://someran.dev/rpgmaker/plugins/mv/SRD_HUDMaker.js/');
 	}
 	return;
 }

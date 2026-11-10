@@ -51,11 +51,11 @@
  *
  *
  * Thank you for reading! Please submit any bugs here:
- * http://sumrndm.site/report-bug/
+ * https://github.com/SomeRanDev/RPGMakerPlugins/issues/new?template=bug.yaml/
  *
  *
  * Check out more of my content in these places:
- * http://sumrndm.site/
+ * https://someran.dev/
  * https://www.youtube.com/SumRndmDde
  *
  *
